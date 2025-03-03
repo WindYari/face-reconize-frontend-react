@@ -1,9 +1,9 @@
 import AdaptiveCard from '@/components/shared/AdaptiveCard'
 import Container from '@/components/shared/Container'
-import EmployeeListTable from './components/EmployeeListTable'
-import EmployeeListActionTools from './components/EmployeeListActionTools'
-import CustomersListTableTools from './components/EmployeeListTableTools'
-import EmployeeListSelected from './components/EmployeeListSelected'
+import EmployeeListTable from './components/ScheduleListTable'
+import EmployeeListActionTools from './components/ScheduleListActionTools'
+import CustomersListTableTools from './components/ScheduleListTableTools'
+import EmployeeListSelected from './components/ScheduleListSelected'
 
 const EmployeeList = () => {
     return (
