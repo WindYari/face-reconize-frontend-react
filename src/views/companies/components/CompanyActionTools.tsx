@@ -1,11 +1,8 @@
 import Button from '@/components/ui/Button'
-import { TbCloudDownload, TbUserPlus } from 'react-icons/tb'
-import { useNavigate } from 'react-router-dom'
+import { TbCloudDownload, TbCloudUpload } from 'react-icons/tb'
 import { CSVLink } from 'react-csv'
 
 const CompanyActionTools = () => {
-    const navigate = useNavigate()
-
     const customerList: any = []
 
     return (
@@ -24,10 +21,9 @@ const CompanyActionTools = () => {
             </CSVLink>
             <Button
                 variant="solid"
-                icon={<TbUserPlus className="text-xl" />}
-                onClick={() => navigate('/employee-create')}
+                icon={<TbCloudUpload className="text-xl" />}
             >
-                Add new
+                Import
             </Button>
         </div>
     )
