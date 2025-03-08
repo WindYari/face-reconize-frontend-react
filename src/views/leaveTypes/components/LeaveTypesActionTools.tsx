@@ -1,5 +1,6 @@
 import Button from '@/components/ui/Button'
-import { TbCloudDownload, TbUserPlus, TbCloudUpload } from 'react-icons/tb'
+import { TbCloudDownload, TbCloudUpload } from 'react-icons/tb'
+import { FaPlus } from 'react-icons/fa'
 import { useNavigate } from 'react-router-dom'
 import { CSVLink } from 'react-csv'
 
@@ -27,6 +28,13 @@ const CompanyActionTools = () => {
                 icon={<TbCloudUpload className="text-xl" />}
             >
                 Import
+            </Button>
+            <Button
+                variant="solid"
+                icon={<FaPlus className="text-xl" />}
+                onClick={() => navigate('/leavegroup')}
+            >
+                Add leave group
             </Button>
         </div>
     )

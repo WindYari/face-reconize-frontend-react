@@ -51,7 +51,7 @@ export type Filter = {
 
 export type LeaveType = {
     _id: string
-    leaveName: string
+    leave_name: string
     credit: number
 }
 
