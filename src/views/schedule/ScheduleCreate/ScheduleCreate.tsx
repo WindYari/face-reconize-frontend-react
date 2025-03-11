@@ -21,7 +21,7 @@ const EmployeeCreate = () => {
         console.log('Submitted values', values)
         setIsSubmiting(true)
 
-        const response = await fetch(
+        const response: any = await fetch(
             'http://localhost:5000/api/schedule/create_schedule',
             {
                 method: 'POST',
@@ -30,12 +30,18 @@ const EmployeeCreate = () => {
             },
         )
 
-        console.log(response)
+        const data = await response.json()
+
+        const toastStatus = response.ok ? 'success' : 'warning'
+
+        await sleep(700)
 
         setIsSubmiting(false)
         toast.push(
-            <Notification type="success">Schedule created!</Notification>,
-            { placement: 'top-center' },
+            <Notification type={toastStatus}>{data.message}</Notification>,
+            {
+                placement: 'top-center',
+            },
         )
         window.location.href = '/schedule'
     }
