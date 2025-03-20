@@ -2,7 +2,7 @@ import useSWR from 'swr'
 import { useLeaveListStore } from '../store/LeaveListStore'
 import type { GetLeavesListResponse } from '../types'
 import type { TableQueries } from '@/@types/common'
-import { apiLeaveList, apiDeleteLeaves } from '@/services/LeaveService'
+import { apiDeleteLeaves, apiPersonalLeaveList } from '@/services/LeaveService'
 
 type LeaveData = {
     leaveIds: string[]
@@ -22,7 +22,7 @@ export default function useLeaveList() {
     const { data, error, isLoading, mutate } = useSWR(
         ['/api/personal/leave', { ...tableData }],
         ([_, params]) =>
-            apiLeaveList<GetLeavesListResponse, TableQueries>(params),
+            apiPersonalLeaveList<GetLeavesListResponse, TableQueries>(params),
         {
             revalidateOnFocus: false,
         },
