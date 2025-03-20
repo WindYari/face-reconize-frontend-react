@@ -24,7 +24,7 @@ const Setting = () => {
     return (
         <>
             <div className="flex flex-col gap-4">
-                <div className="flex items-center justify-start gap-2">
+                <div className="flex justify-start gap-2 items-center">
                     {smaller.xl && (
                         <ToggleDrawer ref={drawerRef} title="Navigation">
                             <ProjectDetailsNavigation
@@ -33,9 +33,9 @@ const Setting = () => {
                             />
                         </ToggleDrawer>
                     )}
-                    <h3>Employee List Report</h3>
+                    <h3>Setting</h3>
                 </div>
-                <div className="mt-6 flex gap-12">
+                <div className="flex gap-12 mt-6">
                     {larger.xl && (
                         <ProjectDetailsNavigation
                             selected={selectedNav}
@@ -45,7 +45,7 @@ const Setting = () => {
                     <div className="w-full">
                         <Suspense
                             fallback={
-                                <div className="my-4 mx-auto text-center flex justify-center">
+                                <div className="flex justify-center text-center mx-auto my-4">
                                     <Spinner size={40} />
                                 </div>
                             }
